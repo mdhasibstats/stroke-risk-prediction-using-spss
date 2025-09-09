@@ -315,7 +315,10 @@ The model was validated using a ROC curve, and an optimal operating threshold wa
 
 **Md. Hasib** <br>
 _BSc Statistics Student, University of Chittagong_ <br>
-Email: mdhasib.stats@gmail.com <br>
-GitHub: [@mdhasibstats](https://github.com/mdhasibstats)
+- Email: mdhasib.stats@gmail.com <br>
+- GitHub: [@mdhasibstats](https://github.com/mdhasibstats) <br>
+- Website: [mdhasibstats.github.io](https://mdhasibstats.github.io/)
+
+
 
 ---
